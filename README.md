@@ -72,21 +72,6 @@ Import the SQL file located in:
 
 database/driving_license.sql
 
-## Project Structure
-
-```text
-DVLD/
-│
-├── src/
-├── database/
-├── screenshots/
-├── README.md
-└── .gitignore
-```
-
-## Screenshots
-
-(Add screenshots here)
 
 ## Future Improvements
 
